@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Links To Extract Codes Locker Playlist 2026</title>
+  <!-- Load Tailwind CSS for responsive layout and utility styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter and JetBrains Mono for crisp typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Base Dark Cyberpunk Theme */
+    :root {
+      --bg-void: #06070d;
+      --bg-panel: #0d101d;
+      --bg-card: #12172a;
+      --neon-cyan: #00f5ff;
+      --neon-pink: #ff2a85;
+      --neon-purple: #a855f7;
+      --neon-green: #10b981;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-void);
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(0, 245, 255, 0.08), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(255, 42, 133, 0.08), transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(168, 85, 247, 0.07), transparent 50%);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Required 2-Second Ease Neon Glow Transition on Neon Buttons & Interactive Cards */
+    .neon-btn {
+      position: relative;
+      background: linear-gradient(135deg, rgba(0, 245, 255, 0.14), rgba(168, 85, 247, 0.14));
+      border: 1px solid rgba(0, 245, 255, 0.45);
+      color: #e0ffff;
+      box-shadow: 0 0 8px rgba(0, 245, 255, 0.18), inset 0 0 6px rgba(0, 245, 255, 0.08);
+      transition: all 2s ease;
+    }
+
+    .neon-btn:hover,
+    .neon-btn:focus-visible {
+      background: linear-gradient(135deg, rgba(0, 245, 255, 0.32), rgba(255, 42, 133, 0.32));
+      border-color: var(--neon-cyan);
+      color: #ffffff;
+      box-shadow:
+        0 0 22px rgba(0, 245, 255, 0.75),
+        0 0 42px rgba(255, 42, 133, 0.45),
+        inset 0 0 14px rgba(0, 245, 255, 0.35);
+      transform: translateY(-2px);
+    }
+
+    .neon-btn-pink {
+      background: linear-gradient(135deg, rgba(255, 42, 133, 0.16), rgba(168, 85, 247, 0.16));
+      border: 1px solid rgba(255, 42, 133, 0.5);
+      color: #ffe4f0;
+      box-shadow: 0 0 8px rgba(255, 42, 133, 0.2);
+      transition: all 2s ease;
+    }
+
+    .neon-btn-pink:hover,
+    .neon-btn-pink:focus-visible {
+      background: linear-gradient(135deg, rgba(255, 42, 133, 0.36), rgba(0, 245, 255, 0.28));
+      border-color: var(--neon-pink);
+      color: #ffffff;
+      box-shadow:
+        0 0 24px rgba(255, 42, 133, 0.8),
+        0 0 44px rgba(0, 245, 255, 0.4);
+      transform: translateY(-2px);
+    }
+
+    /* Flexbox Title Cards with 2s ease glow */
+    .flex-title-card {
+      flex: 1 1 280px;
+      max-width: 100%;
+      background: linear-gradient(180deg, rgba(18, 23, 42, 0.92) 0%, rgba(11, 15, 28, 0.96) 100%);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+      transition: all 2s ease;
+      cursor: pointer;
+    }
+
+    .flex-title-card:hover {
+      border-color: var(--neon-cyan);
+      background: linear-gradient(180deg, rgba(22, 33, 58, 0.98) 0%, rgba(28, 16, 44, 0.98) 100%);
+      box-shadow:
+        0 0 24px rgba(0, 245, 255, 0.55),
+        0 0 45px rgba(255, 42, 133, 0.3),
+        inset 0 0 14px rgba(0, 245, 255, 0.18);
+      transform: translateY(-3px);
+    }
+
+    .flex-title-card.active-card {
+      border-color: var(--neon-pink);
+      box-shadow:
+        0 0 26px rgba(255, 42, 133, 0.7),
+        0 0 48px rgba(0, 245, 255, 0.35),
+        inset 0 0 16px rgba(255, 42, 133, 0.22);
+    }
+
+    /* Active reveal pulse animation */
+    @keyframes revealFlash {
+      0% {
+        box-shadow: 0 0 36px rgba(0, 245, 255, 0.95), 0 0 60px rgba(255, 42, 133, 0.7);
+      }
+      100% {
+        box-shadow: 0 0 22px rgba(0, 245, 255, 0.35), 0 0 36px rgba(255, 42, 133, 0.2);
+      }
+    }
+
+    .reveal-active {
+      animation: revealFlash 1.2s ease-out;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080a12;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #00f5ff;
+    }
+  </style>
+</head>
+<body class="p-3 sm:p-6 md:p-8">
+  <div class="max-w-7xl mx-auto space-y-6 sm:space-y-8">
+
+    <!-- Header Section -->
+    <header class="rounded-2xl bg-[#0d101d]/90 border border-cyan-500/30 p-5 sm:p-7 shadow-2xl">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div class="space-y-2">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-cyan-500/10 text-cyan-300 border border-cyan-400/30">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+            15 Locker Extractor Links Ready
+          </div>
+          <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-cyan-300 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">
+            Links To Extract Codes Locker Playlist 2026
+          </h1>
+          <p class="text-sm sm:text-base text-slate-400 max-w-3xl">
+            Click any <span class="text-cyan-300 font-semibold">Flexbox Title</span> or <span class="text-pink-300 font-semibold">Table Row</span> to immediately reveal the clicked link below, launch it in a new tab, copy it, and auto-save your activity.
+          </p>
+        </div>
+
+        <!-- Live Clock & Auto-Open Toggle -->
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 px-4 py-2.5 text-left sm:text-right">
+            <div class="text-[11px] uppercase tracking-wider text-slate-400">Real-Time Clock</div>
+            <div id="liveClock" class="mono text-xs sm:text-sm font-semibold text-cyan-300">Loading...</div>
+          </div>
+
+          <button
+            id="toggleAutoTabBtn"
+            type="button"
+            class="neon-btn rounded-xl px-4 py-3 text-xs sm:text-sm font-semibold flex items-center gap-2"
+            title="Toggle whether clicking a flexbox title also attempts opening a new tab immediately"
+          >
+            <span id="autoTabIndicator" class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <span id="autoTabLabel">Instant Tab Open: ON</span>
+          </button>
+
+          <button
+            id="resetStatsBtn"
+            type="button"
+            class="neon-btn-pink rounded-xl px-4 py-3 text-xs sm:text-sm font-semibold"
+          >
+            Reset Stats
+          </button>
+        </div>
+      </div>
+
+      <!-- Status Toast / Message Banner (replaces alert()) -->
+      <div id="statusBanner" class="hidden mt-4 rounded-xl px-4 py-3 text-xs sm:text-sm font-medium border transition-all duration-300"></div>
+    </header>
+
+    <!-- Instant Revealed / Active Link Showcase Bar -->
+    <section
+      id="activeLinkSection"
+      class="rounded-2xl bg-gradient-to-r from-[#11172d] via-[#17132b] to-[#11172d] border-2 border-cyan-400/60 p-5 sm:p-6 shadow-2xl"
+    >
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div class="space-y-1.5 min-w-0 flex-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-bold uppercase tracking-wider bg-pink-500/20 text-pink-300 border border-pink-400/40">
+              Active / Revealed Link
+            </span>
+            <span id="activeItemIndex" class="mono text-xs text-cyan-300 font-semibold">#—</span>
+            <span id="activeItemClicks" class="mono text-xs text-slate-400">Clicks: 0</span>
+          </div>
+
+          <h2 id="activeLinkTitle" class="text-lg sm:text-xl font-bold text-white break-words">
+            Click any Flexbox Title below to reveal its link immediately
+          </h2>
+
+          <div class="flex items-center gap-2 pt-1">
+            <a
+              id="activeLinkUrlDisplay"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mono text-xs sm:text-sm text-cyan-300 hover:text-pink-300 underline decoration-cyan-500/50 break-all transition-colors"
+            >
+              No link selected yet
+            </a>
+          </div>
+
+          <div id="lastSavedMeta" class="text-xs text-slate-400 pt-1">
+            Last saved activity: None yet
+          </div>
+        </div>
+
+        <!-- Action Buttons with 2s ease neon glow -->
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <button
+            id="openActiveBtn"
+            type="button"
+            disabled
+            class="neon-btn rounded-xl px-5 py-3 text-xs sm:text-sm font-bold disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            Open Link Now ↗
+          </button>
+          <button
+            id="copyActiveBtn"
+            type="button"
+            disabled
+            class="neon-btn-pink rounded-xl px-5 py-3 text-xs sm:text-sm font-bold disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            Copy URL
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flexbox Grid of Title Cards -->
+    <section class="rounded-2xl bg-[#0d101d]/85 border border-slate-800 p-5 sm:p-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-cyan-300">
+            Flexbox Title Launcher (15 Titles)
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-400">
+            Hover for 2-second ease neon glow • Click any title to reveal the link right away
+          </p>
+        </div>
+        <span class="mono text-xs text-fuchsia-300 bg-fuchsia-500/10 border border-fuchsia-400/30 px-3 py-1.5 rounded-lg self-start sm:self-auto">
+          FLEXBOX • 2S EASE GLOW
+        </span>
+      </div>
+
+      <!-- Flexbox Container -->
+      <div id="flexboxGrid" class="flex flex-wrap gap-4"></div>
+    </section>
+
+    <!-- Structured Table of All 15 Links -->
+    <section class="rounded-2xl bg-[#0d101d]/85 border border-slate-800 p-5 sm:p-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-pink-300">
+            15 Links Title Table
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-400">
+            All 15 extractor playlist URLs with readable titles, click counts, and instant actions
+          </p>
+        </div>
+
+        <!-- Quick Filter Input -->
+        <div class="w-full sm:w-72">
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Filter titles or URLs..."
+            class="w-full rounded-xl bg-slate-900/90 border border-slate-700 focus:border-cyan-400 focus:outline-none px-4 py-2.5 text-sm text-white placeholder-slate-500 transition-colors"
+          />
+        </div>
+      </div>
+
+      <!-- Responsive Table Wrapper -->
+      <div class="overflow-x-auto rounded-xl border border-slate-800">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-900/95 border-b border-slate-800 text-xs uppercase tracking-wider text-cyan-300">
+              <th class="py-3.5 px-4">#</th>
+              <th class="py-3.5 px-4">Title (Click to Reveal Link)</th>
+              <th class="py-3.5 px-4">Full URL</th>
+              <th class="py-3.5 px-4 text-center">Clicks</th>
+              <th class="py-3.5 px-4 text-right">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="linksTableBody" class="divide-y divide-slate-800/80 text-sm"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    /**
+     * Exact 15 URLs provided for "Links To Extract Codes Locker Playlist 2026".
+     * Each entry is mapped to a clean, readable title derived from its URL slug.
+     */
+    const RAW_URLS = [
+      "https://ragesband1.github.io/November-1-2026-Link-To-Code-Extractor/",
+      "https://ragesband1.github.io/December-1-2026-Link-To-Code-Extractor---For-Your-Own-Website-Only/",
+      "https://ragesband1.github.io/December-1-2026-Link-To-Code-Extractor---View-Blocked-Source-Page/",
+      "https://ragesband1.github.io/December-1-2026-Link-To-Code-Extractor---Unblocked-Only/",
+      "https://ragesband1.github.io/December-1-2026-Link-To-Code-Extractor---Unblocked-Only---LEGIT-WORKING/",
+      "https://ragesband1.github.io/December-1-2026-Link-to-View-Blocked-Extractor-Source-Page/",
+      "https://ragesband1.github.io/December-1-2026-Block-to-Unblock-Code-Link-Extractor/",
+      "https://ragesband1.github.io/December-1-2026-Link-to-Code-Extractor-Unblocked-Block-to-Unblock-Reader/",
+      "https://ragesband1.github.io/December-1-2026-Link-To-Code-Extract-Blocked-To-Unblocked-Then-Download/",
+      "https://ragesband1.github.io/December-1-2026-Link-to-Code-Extractor-amp-View-Blocked-Source-Page/",
+      "https://ragesband1.github.io/December-1-2026-Link-to-Code-Source-Extractor-Unblock-Converter/",
+      "https://ragesband1.github.io/December-1-2026-Link-to-Code-Source-Extractor-Unblock-Converter-Evolved-And-Level-Up/",
+      "https://ragesband1.github.io/December-1-2026-Link-To-Code-Extractor---Hate-Blocked-Sorry-No-View-Page-Source-Available/",
+      "https://ragesband1.github.io/December-1-2026-Link-to-Code-Source-Extractor-Unblock-Converter-Mechanism-AI-Mr-Beast/",
+      "https://ragesband1.github.io/December-1-2026-Link-Code-Extractor-Done-With-AI-Voices-Congratulations-Happy-Advance-New-Year-2027/"
+    ];
+
+    const STORAGE_KEY = "locker_playlist_2026_state_v1";
+
+    /**
+     * Converts a GitHub Pages URL slug into a readable, clean display title.
+     * @param {string} url
+     * @returns {string}
+     */
+    function deriveTitleFromUrl(url) {
+      try {
+        const parsed = new URL(url);
+        const slug = parsed.pathname.replace(/^\/+|\/+$/g, "");
+        if (!slug) return url;
+
+        return slug
+          .replace(/---+/g, " — ")
+          .replace(/-/g, " ")
+          .replace(/\bamp\b/gi, "&")
+          .replace(/\s+/g, " ")
+          .trim();
+      } catch (err) {
+        console.error("Failed to parse URL for title:", url, err);
+        return url;
+      }
+    }
+
+    // Build structured playlist dataset
+    const PLAYLIST_ITEMS = RAW_URLS.map((url, idx) => ({
+      id: idx + 1,
+      title: deriveTitleFromUrl(url),
+      url
+    }));
+
+    // Default persisted state
+    const DEFAULT_STATE = {
+      activeId: null,
+      clicks: {},
+      lastClickedAt: null,
+      instantTabOpen: true
+    };
+
+    /**
+     * Loads persisted state safely from localStorage.
+     */
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return { ...DEFAULT_STATE };
+        const parsed = JSON.parse(raw);
+        return {
+          activeId: typeof parsed.activeId === "number" ? parsed.activeId : null,
+          clicks: parsed.clicks && typeof parsed.clicks === "object" ? parsed.clicks : {},
+          lastClickedAt: parsed.lastClickedAt || null,
+          instantTabOpen: typeof parsed.instantTabOpen === "boolean" ? parsed.instantTabOpen : true
+        };
+      } catch (err) {
+        console.error("Error reading localStorage:", err);
+        return { ...DEFAULT_STATE };
+      }
+    }
+
+    /**
+     * Saves current state to localStorage.
+     */
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (err) {
+        console.error("Error writing localStorage:", err);
+      }
+    }
+
+    let appState = loadState();
+
+    /**
+     * Displays a non-blocking status message banner (never uses alert()).
+     * @param {string} message
+     * @param {"info"|"success"|"warn"} type
+     */
+    function showStatus(message, type = "info") {
+      const banner = document.getElementById("statusBanner");
+      if (!banner) return;
+
+      const styles = {
+        info: "bg-cyan-500/10 border-cyan-400/40 text-cyan-200",
+        success: "bg-emerald-500/10 border-emerald-400/40 text-emerald-200",
+        warn: "bg-pink-500/10 border-pink-400/40 text-pink-200"
+      };
+
+      banner.className = `mt-4 rounded-xl px-4 py-3 text-xs sm:text-sm font-medium border block ${styles[type] || styles.info}`;
+      banner.textContent = message;
+    }
+
+    /**
+     * Formats current date/time into a readable timestamp string.
+     */
+    function formatTimestamp(dateObj = new Date()) {
+      return dateObj.toLocaleString("en-US", {
+        weekday: "short",
+        year: "numeric",
+        month: "short",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true
+      });
+    }
+
+    /**
+     * Updates the real-time clock in the header.
+     */
+    function updateClock() {
+      const clockEl = document.getElementById("liveClock");
+      if (clockEl) {
+        clockEl.textContent = formatTimestamp(new Date());
+      }
+    }
+
+    /**
+     * Updates the Instant Tab Open toggle button UI.
+     */
+    function renderInstantTabToggle() {
+      const indicator = document.getElementById("autoTabIndicator");
+      const label = document.getElementById("autoTabLabel");
+      if (!indicator || !label) return;
+
+      if (appState.instantTabOpen) {
+        indicator.className = "w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]";
+        label.textContent = "Instant Tab Open: ON";
+      } else {
+        indicator.className = "w-2.5 h-2.5 rounded-full bg-slate-500";
+        label.textContent = "Instant Tab Open: OFF";
+      }
+    }
+
+    /**
+     * Renders the Active / Revealed Link banner at the top of the page.
+     */
+    function renderActiveLinkShowcase(shouldFlash = false) {
+      const section = document.getElementById("activeLinkSection");
+      const indexEl = document.getElementById("activeItemIndex");
+      const clicksEl = document.getElementById("activeItemClicks");
+      const titleEl = document.getElementById("activeLinkTitle");
+      const urlEl = document.getElementById("activeLinkUrlDisplay");
+      const metaEl = document.getElementById("lastSavedMeta");
+      const openBtn = document.getElementById("openActiveBtn");
+      const copyBtn = document.getElementById("copyActiveBtn");
+
+      const item = PLAYLIST_ITEMS.find((entry) => entry.id === appState.activeId);
+
+      if (!item) {
+        indexEl.textContent = "#—";
+        clicksEl.textContent = "Clicks: 0";
+        titleEl.textContent = "Click any Flexbox Title below to reveal its link immediately";
+        urlEl.textContent = "No link selected yet";
+        urlEl.setAttribute("href", "#");
+        metaEl.textContent = "Last saved activity: None yet";
+        openBtn.disabled = true;
+        copyBtn.disabled = true;
+        return;
+      }
+
+      const count = appState.clicks[item.id] || 0;
+      indexEl.textContent = `#${String(item.id).padStart(2, "0")} / 15`;
+      clicksEl.textContent = `Clicks: ${count}`;
+      titleEl.textContent = item.title;
+      urlEl.textContent = item.url;
+      urlEl.setAttribute("href", item.url);
+      metaEl.textContent = appState.lastClickedAt
+        ? `Auto-saved to localStorage • Last clicked: ${appState.lastClickedAt}`
+        : "Auto-saved to localStorage";
+
+      openBtn.disabled = false;
+      copyBtn.disabled = false;
+
+      if (shouldFlash && section) {
+        section.classList.remove("reveal-active");
+        void section.offsetWidth; // trigger reflow
+        section.classList.add("reveal-active");
+      }
+    }
+
+    /**
+     * Renders all 15 Flexbox Title Cards.
+     */
+    function renderFlexboxGrid() {
+      const container = document.getElementById("flexboxGrid");
+      if (!container) return;
+
+      container.innerHTML = "";
+
+      PLAYLIST_ITEMS.forEach((item) => {
+        const isActive = item.id === appState.activeId;
+        const clickCount = appState.clicks[item.id] || 0;
+
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = `flex-title-card rounded-2xl p-4 text-left flex flex-col justify-between gap-3 ${isActive ? "active-card" : ""}`;
+        card.setAttribute("aria-label", `Reveal link for ${item.title}`);
+
+        card.innerHTML = `
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="mono text-xs font-bold px-2.5 py-0.5 rounded-md bg-cyan-500/15 text-cyan-300 border border-cyan-400/30">
+                LINK #${String(item.id).padStart(2, "0")}
+              </span>
+              <span class="mono text-xs text-slate-400">
+                ${clickCount} ${clickCount === 1 ? "click" : "clicks"}
+              </span>
+            </div>
+            <div class="text-sm sm:text-base font-bold text-white leading-snug">
+              ${escapeHtml(item.title)}
+            </div>
+          </div>
+          <div class="pt-2 border-t border-slate-800/90 flex items-center justify-between gap-2">
+            <span class="mono text-[11px] text-pink-300 truncate">${escapeHtml(item.url)}</span>
+            <span class="neon-btn text-[11px] font-semibold px-2.5 py-1 rounded-lg shrink-0">
+              Reveal ↗
+            </span>
+          </div>
+        `;
+
+        card.addEventListener("click", () => {
+          handleLinkSelection(item.id, "Flexbox Title");
+        });
+
+        container.appendChild(card);
+      });
+    }
+
+    /**
+     * Renders the 15-row table filtered by the search query.
+     */
+    function renderLinksTable(filterText = "") {
+      const tbody = document.getElementById("linksTableBody");
+      if (!tbody) return;
+
+      const query = filterText.trim().toLowerCase();
+      const filtered = PLAYLIST_ITEMS.filter((item) =>
+        !query ||
+        item.title.toLowerCase().includes(query) ||
+        item.url.toLowerCase().includes(query) ||
+        String(item.id).includes(query)
+      );
+
+      tbody.innerHTML = "";
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="5" class="py-8 px-4 text-center text-slate-400">
+              No matching extractor links found for "${escapeHtml(filterText)}".
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      filtered.forEach((item) => {
+        const isActive = item.id === appState.activeId;
+        const clickCount = appState.clicks[item.id] || 0;
+
+        const tr = document.createElement("tr");
+        tr.className = `transition-colors ${
+          isActive
+            ? "bg-fuchsia-950/30 border-l-4 border-l-pink-400"
+            : "hover:bg-slate-900/70"
+        }`;
+
+        tr.innerHTML = `
+          <td class="py-3.5 px-4 mono text-xs font-bold text-cyan-300 whitespace-nowrap">
+            ${String(item.id).padStart(2, "0")}
+          </td>
+          <td class="py-3.5 px-4 font-semibold text-white">
+            <button
+              type="button"
+              class="text-left hover:text-cyan-300 transition-colors cursor-pointer"
+              data-reveal-id="${item.id}"
+            >
+              ${escapeHtml(item.title)}
+            </button>
+          </td>
+          <td class="py-3.5 px-4 mono text-xs text-slate-300 break-all max-w-md">
+            <a
+              href="${escapeAttribute(item.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-cyan-300 hover:text-pink-300 underline decoration-cyan-500/40"
+              data-direct-link-id="${item.id}"
+            >
+              ${escapeHtml(item.url)}
+            </a>
+          </td>
+          <td class="py-3.5 px-4 mono text-xs text-center font-semibold text-fuchsia-300">
+            ${clickCount}
+          </td>
+          <td class="py-3.5 px-4 text-right whitespace-nowrap">
+            <div class="inline-flex items-center gap-2">
+              <button
+                type="button"
+                class="neon-btn px-3 py-1.5 rounded-lg text-xs font-semibold"
+                data-reveal-id="${item.id}"
+              >
+                Show Link
+              </button>
+              <button
+                type="button"
+                class="neon-btn-pink px-3 py-1.5 rounded-lg text-xs font-semibold"
+                data-copy-id="${item.id}"
+              >
+                Copy
+              </button>
+            </div>
+          </td>
+        `;
+
+        // Title or "Show Link" button immediately reveals the link
+        tr.querySelectorAll(`[data-reveal-id="${item.id}"]`).forEach((btn) => {
+          btn.addEventListener("click", () => {
+            handleLinkSelection(item.id, "Table Title");
+          });
+        });
+
+        // Direct link click also tracks & reveals
+        const directAnchor = tr.querySelector(`[data-direct-link-id="${item.id}"]`);
+        if (directAnchor) {
+          directAnchor.addEventListener("click", () => {
+            recordClickAndReveal(item.id, false);
+          });
+        }
+
+        // Copy button copies URL using fallback-safe execCommand
+        const copyBtn = tr.querySelector(`[data-copy-id="${item.id}"]`);
+        if (copyBtn) {
+          copyBtn.addEventListener("click", () => {
+            copyUrlToClipboard(item.url, item.title);
+          });
+        }
+
+        tbody.appendChild(tr);
+      });
+    }
+
+    /**
+     * Records click count, updates last clicked timestamp, saves to localStorage,
+     * and optionally triggers instant tab open.
+     */
+    function recordClickAndReveal(itemId, allowInstantTab = true) {
+      const item = PLAYLIST_ITEMS.find((entry) => entry.id === itemId);
+      if (!item) return;
+
+      appState.activeId = item.id;
+      appState.clicks[item.id] = (appState.clicks[item.id] || 0) + 1;
+      appState.lastClickedAt = formatTimestamp(new Date());
+      saveState();
+
+      const searchInput = document.getElementById("searchInput");
+      renderActiveLinkShowcase(true);
+      renderFlexboxGrid();
+      renderLinksTable(searchInput ? searchInput.value : "");
+
+      showStatus(
+        `Revealed Link #${item.id}: "${item.title}" → ${item.url}`,
+        "success"
+      );
+
+      if (allowInstantTab && appState.instantTabOpen) {
+        try {
+          const opened = window.open(item.url, "_blank", "noopener,noreferrer");
+          if (!opened) {
+            showStatus(
+              `Link revealed below (${item.url}). Pop-up blocker prevented a new tab—click "Open Link Now ↗" to launch.`,
+              "warn"
+            );
+          }
+        } catch (err) {
+          console.error("Error opening link in new tab:", err);
+        }
+      }
+    }
+
+    /**
+     * Handles clicking a Flexbox Title or Table Title.
+     */
+    function handleLinkSelection(itemId, sourceLabel) {
+      recordClickAndReveal(itemId, true);
+      const showcase = document.getElementById("activeLinkSection");
+      if (showcase) {
+        showcase.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+      console.info(`[${sourceLabel}] Selected link #${itemId}`);
+    }
+
+    /**
+     * Copies a URL string to clipboard using document.execCommand('copy')
+     * for reliable behavior inside embedded previews/iframes.
+     */
+    function copyUrlToClipboard(url, label = "Link") {
+      try {
+        const tempTextarea = document.createElement("textarea");
+        tempTextarea.value = url;
+        tempTextarea.setAttribute("readonly", "");
+        tempTextarea.style.position = "fixed";
+        tempTextarea.style.left = "-9999px";
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+
+        const successful = document.execCommand("copy");
+        document.body.removeChild(tempTextarea);
+
+        if (successful) {
+          showStatus(`Copied to clipboard (${label}): ${url}`, "success");
+        } else {
+          showStatus(`Could not auto-copy. Select and copy manually: ${url}`, "warn");
+        }
+      } catch (err) {
+        console.error("Clipboard copy failed:", err);
+        showStatus(`Copy failed. URL: ${url}`, "warn");
+      }
+    }
+
+    /**
+     * Escapes HTML special characters for safe text rendering.
+     */
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    /**
+     * Escapes attribute strings.
+     */
+    function escapeAttribute(str) {
+      return escapeHtml(str);
+    }
+
+    /**
+     * Binds top-level controls and initializes the UI.
+     */
+    function initApp() {
+      updateClock();
+      setInterval(updateClock, 1000);
+
+      renderInstantTabToggle();
+      renderActiveLinkShowcase(false);
+      renderFlexboxGrid();
+      renderLinksTable("");
+
+      // Open active link button
+      const openActiveBtn = document.getElementById("openActiveBtn");
+      if (openActiveBtn) {
+        openActiveBtn.addEventListener("click", () => {
+          const item = PLAYLIST_ITEMS.find((entry) => entry.id === appState.activeId);
+          if (item) {
+            window.open(item.url, "_blank", "noopener,noreferrer");
+          }
+        });
+      }
+
+      // Copy active link button
+      const copyActiveBtn = document.getElementById("copyActiveBtn");
+      if (copyActiveBtn) {
+        copyActiveBtn.addEventListener("click", () => {
+          const item = PLAYLIST_ITEMS.find((entry) => entry.id === appState.activeId);
+          if (item) {
+            copyUrlToClipboard(item.url, item.title);
+          }
+        });
+      }
+
+      // Toggle Instant Tab Open
+      const toggleAutoTabBtn = document.getElementById("toggleAutoTabBtn");
+      if (toggleAutoTabBtn) {
+        toggleAutoTabBtn.addEventListener("click", () => {
+          appState.instantTabOpen = !appState.instantTabOpen;
+          saveState();
+          renderInstantTabToggle();
+          showStatus(
+            appState.instantTabOpen
+              ? "Instant Tab Open is now ON: clicking a Flexbox Title reveals the link and opens a new tab."
+              : "Instant Tab Open is now OFF: clicking a Flexbox Title reveals the link in the banner without opening a new tab.",
+            "info"
+          );
+        });
+      }
+
+      // Reset stats button
+      const resetStatsBtn = document.getElementById("resetStatsBtn");
+      if (resetStatsBtn) {
+        resetStatsBtn.addEventListener("click", () => {
+          appState = {
+            activeId: null,
+            clicks: {},
+            lastClickedAt: null,
+            instantTabOpen: appState.instantTabOpen
+          };
+          saveState();
+          const searchInput = document.getElementById("searchInput");
+          renderActiveLinkShowcase(false);
+          renderFlexboxGrid();
+          renderLinksTable(searchInput ? searchInput.value : "");
+          showStatus("Cleared saved click counts and active link state.", "info");
+        });
+      }
+
+      // Search / filter input
+      const searchInput = document.getElementById("searchInput");
+      if (searchInput) {
+        searchInput.addEventListener("input", (e) => {
+          renderLinksTable(e.target.value);
+        });
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", initApp);
+  </script>
+</body>
+</html>
